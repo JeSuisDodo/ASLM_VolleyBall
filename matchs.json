@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T23:52:50+00:00",
+ "maj": "2026-12-03T05:00:27+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -268,7 +268,7 @@
     },
     {
      "code": "DSMA024",
-     "date": "2026-12-02",
+     "date": "2026-12-08",
      "heure": "20:45",
      "dom": "USAC 1",
      "ext": "ENOA 1",
@@ -581,11 +581,11 @@
     {
      "rang": 4,
      "equipe": "SCO 2",
-     "pts": 7,
-     "j": 4,
-     "g": 2,
+     "pts": 10,
+     "j": 5,
+     "g": 3,
      "p": 2,
-     "sp": 9,
+     "sp": 12,
      "sc": 7
     },
     {
@@ -632,11 +632,11 @@
      "rang": 9,
      "equipe": "VCA 1",
      "pts": 2,
-     "j": 5,
+     "j": 6,
      "g": 0,
-     "p": 5,
+     "p": 6,
      "sp": 6,
-     "sc": 15
+     "sc": 18
     }
    ],
    "matchs": [
@@ -899,10 +899,10 @@
      "heure": "20:45",
      "dom": "VCA 1",
      "ext": "SCO 2",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "FRANÇOIS CEVERT"
+     "sd": 0,
+     "se": 3,
+     "sets": "18:25, 22:25, 22:25",
+     "salle": ""
     },
     {
      "code": "DS1A032",
@@ -1462,12 +1462,12 @@
     {
      "rang": 3,
      "equipe": "MURS ERIGNE 2",
-     "pts": 11,
-     "j": 5,
-     "g": 3,
+     "pts": 14,
+     "j": 6,
+     "g": 4,
      "p": 2,
-     "sp": 13,
-     "sc": 7
+     "sp": 16,
+     "sc": 8
     },
     {
      "rang": 4,
@@ -1493,11 +1493,11 @@
      "rang": 6,
      "equipe": "ASPTT 2",
      "pts": 5,
-     "j": 4,
+     "j": 5,
      "g": 1,
-     "p": 3,
-     "sp": 8,
-     "sc": 10
+     "p": 4,
+     "sp": 9,
+     "sc": 13
     },
     {
      "rang": 7,
@@ -1779,10 +1779,10 @@
      "heure": "20:30",
      "dom": "MURS ERIGNE 2",
      "ext": "ASPTT 2",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DES GRANDS MOULINS"
+     "sd": 3,
+     "se": 1,
+     "sets": "23:25, 25:10, 25:12, 25:15",
+     "salle": ""
     },
     {
      "code": "DS2A030",
@@ -2338,10 +2338,20 @@
      "g": 6,
      "p": 0,
      "sp": 18,
-     "sc": 1
+     "sc": 2
     },
     {
      "rang": 2,
+     "equipe": "ASLM 5",
+     "pts": 15,
+     "j": 6,
+     "g": 5,
+     "p": 1,
+     "sp": 16,
+     "sc": 4
+    },
+    {
+     "rang": 3,
      "equipe": "SCO 4",
      "pts": 12,
      "j": 6,
@@ -2349,16 +2359,6 @@
      "p": 1,
      "sp": 15,
      "sc": 10
-    },
-    {
-     "rang": 3,
-     "equipe": "ASLM 5",
-     "pts": 12,
-     "j": 5,
-     "g": 4,
-     "p": 1,
-     "sp": 13,
-     "sc": 4
     },
     {
      "rang": 4,
@@ -2404,11 +2404,11 @@
      "rang": 8,
      "equipe": "BAUGE 2",
      "pts": 5,
-     "j": 5,
+     "j": 6,
      "g": 1,
-     "p": 4,
+     "p": 5,
      "sp": 9,
-     "sc": 14
+     "sc": 17
     },
     {
      "rang": 9,
@@ -2417,7 +2417,7 @@
      "j": 5,
      "g": 1,
      "p": 4,
-     "sp": 6,
+     "sp": 7,
      "sc": 13
     },
     {
@@ -2724,10 +2724,10 @@
      "heure": "20:30",
      "dom": "BAUGE 2",
      "ext": "ASLM 5",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "COMPLEXE SPORTIF DE CHATEAUCOI"
+     "sd": 0,
+     "se": 3,
+     "sets": "15:25, 21:25, 22:25",
+     "salle": ""
     },
     {
      "code": "DS3A028",
@@ -2758,8 +2758,8 @@
      "dom": "ASLM 8",
      "ext": "LE LION 2",
      "sd": 3,
-     "se": 0,
-     "sets": "25:17, 25:14, 25:19",
+     "se": 1,
+     "sets": "25:17, 25:14, 22:25, 25:19",
      "salle": ""
     },
     {
@@ -4647,7 +4647,7 @@
     },
     {
      "code": "COMA013",
-     "date": "2027-01-03",
+     "date": "2026-12-04",
      "heure": "20:00",
      "dom": "SCO R2",
      "ext": "SCO PNM",
@@ -4707,26 +4707,26 @@
     },
     {
      "code": "COMA018",
-     "date": "2027-01-03",
-     "heure": "20:00",
-     "dom": "ASLM 9",
-     "ext": "ST BARTH R2",
+     "date": "2026-12-03",
+     "heure": "20:30",
+     "dom": "ST BARTH R2",
+     "ext": "ASLM 9",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "SALLE JEAN LEHAY",
+     "salle": "SALLE DE LA GEMMETRIE",
      "tour": "2ème tour de COUPE"
     },
     {
      "code": "COMA019",
-     "date": "2027-01-03",
-     "heure": "20:00",
-     "dom": "SCO DEP 1",
-     "ext": "ASLM 2",
+     "date": "2026-12-10",
+     "heure": "20:30",
+     "dom": "ASLM 2",
+     "ext": "SCO DEP 1",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU",
+     "salle": "SALLE JEAN LEHAY",
      "tour": "2ème tour de COUPE"
     },
     {
