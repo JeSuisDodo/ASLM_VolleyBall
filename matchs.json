@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T05:00:27+00:00",
+ "maj": "2026-12-04T05:57:11+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -10,11 +10,11 @@
     {
      "rang": 1,
      "equipe": "ASLM 2",
-     "pts": 12,
-     "j": 4,
-     "g": 4,
+     "pts": 15,
+     "j": 5,
+     "g": 5,
      "p": 0,
-     "sp": 12,
+     "sp": 15,
      "sc": 1
     },
     {
@@ -29,6 +29,16 @@
     },
     {
      "rang": 3,
+     "equipe": "LE LION 1",
+     "pts": 9,
+     "j": 5,
+     "g": 3,
+     "p": 2,
+     "sp": 9,
+     "sc": 8
+    },
+    {
+     "rang": 4,
      "equipe": "ENOA 1",
      "pts": 7,
      "j": 4,
@@ -38,24 +48,14 @@
      "sc": 6
     },
     {
-     "rang": 4,
-     "equipe": "LE LION 1",
-     "pts": 6,
-     "j": 4,
-     "g": 2,
-     "p": 2,
-     "sp": 6,
-     "sc": 8
-    },
-    {
      "rang": 5,
      "equipe": "ASPTT 1",
      "pts": 5,
-     "j": 4,
+     "j": 5,
      "g": 2,
-     "p": 2,
+     "p": 3,
      "sp": 7,
-     "sc": 9
+     "sc": 12
     },
     {
      "rang": 6,
@@ -71,11 +71,11 @@
      "rang": 7,
      "equipe": "MURS ERIGNE 1",
      "pts": 1,
-     "j": 4,
+     "j": 5,
      "g": 0,
-     "p": 4,
+     "p": 5,
      "sp": 4,
-     "sc": 12
+     "sc": 15
     }
    ],
    "matchs": [
@@ -250,10 +250,10 @@
      "heure": "20:30",
      "dom": "ASLM 2",
      "ext": "MURS ERIGNE 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN MONNET"
+     "sd": 3,
+     "se": 0,
+     "sets": "25:9, 25:14, 25:12",
+     "salle": ""
     },
     {
      "code": "DSMA023",
@@ -261,10 +261,10 @@
      "heure": "20:30",
      "dom": "ASPTT 1",
      "ext": "LE LION 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE VOLTAIRE"
+     "sd": 0,
+     "se": 3,
+     "sets": "23:25, 16:25, 18:25",
+     "salle": ""
     },
     {
      "code": "DSMA024",
@@ -611,22 +611,22 @@
     {
      "rang": 7,
      "equipe": "LONGUE 1",
-     "pts": 2,
-     "j": 4,
-     "g": 1,
+     "pts": 5,
+     "j": 5,
+     "g": 2,
      "p": 3,
-     "sp": 5,
+     "sp": 8,
      "sc": 11
     },
     {
      "rang": 8,
      "equipe": "SCO 1",
      "pts": 2,
-     "j": 4,
+     "j": 5,
      "g": 1,
-     "p": 3,
+     "p": 4,
      "sp": 4,
-     "sc": 11
+     "sc": 14
     },
     {
      "rang": 9,
@@ -877,10 +877,10 @@
      "heure": "20:45",
      "dom": "LONGUE 1",
      "ext": "SCO 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA TÊTE NOIRE"
+     "sd": 3,
+     "se": 0,
+     "sets": "25:14, 25:19, 25:9",
+     "salle": ""
     },
     {
      "code": "DS1A029",
@@ -3577,7 +3577,7 @@
     },
     {
      "code": "COFA013",
-     "date": "2027-01-03",
+     "date": "2026-12-21",
      "heure": "20:00",
      "dom": "LA CHRISTINA",
      "ext": "ECVB R2",
@@ -4648,7 +4648,7 @@
     {
      "code": "COMA013",
      "date": "2026-12-04",
-     "heure": "20:00",
+     "heure": "19:30",
      "dom": "SCO R2",
      "ext": "SCO PNM",
      "sd": null,
@@ -4711,10 +4711,10 @@
      "heure": "20:30",
      "dom": "ST BARTH R2",
      "ext": "ASLM 9",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:15, 25:14, 25:23",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
