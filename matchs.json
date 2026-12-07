@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T14:25:03+00:00",
+ "maj": "2026-12-07T16:59:19+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -551,11 +551,11 @@
     {
      "rang": 1,
      "equipe": "ASCCHU 1",
-     "pts": 14,
-     "j": 5,
-     "g": 5,
+     "pts": 17,
+     "j": 6,
+     "g": 6,
      "p": 0,
-     "sp": 15,
+     "sp": 18,
      "sc": 4
     },
     {
@@ -570,16 +570,6 @@
     },
     {
      "rang": 3,
-     "equipe": "ASLM 4",
-     "pts": 10,
-     "j": 4,
-     "g": 3,
-     "p": 1,
-     "sp": 11,
-     "sc": 5
-    },
-    {
-     "rang": 4,
      "equipe": "SCO 2",
      "pts": 10,
      "j": 5,
@@ -587,6 +577,16 @@
      "p": 2,
      "sp": 12,
      "sc": 7
+    },
+    {
+     "rang": 4,
+     "equipe": "ASLM 4",
+     "pts": 10,
+     "j": 5,
+     "g": 3,
+     "p": 2,
+     "sp": 11,
+     "sc": 8
     },
     {
      "rang": 5,
@@ -888,10 +888,10 @@
      "heure": "20:45",
      "dom": "ASCCHU 1",
      "ext": "ASLM 4",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN MONNET"
+     "sd": 3,
+     "se": 0,
+     "sets": "25:17, 25:19, 25:16",
+     "salle": ""
     },
     {
      "code": "DS1A030",
@@ -3625,20 +3625,20 @@
     },
     {
      "code": "COFA017",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-14",
+     "heure": "21:00",
      "dom": "VCA DS",
      "ext": "VVB DEP",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "FRANÇOIS CEVERT",
+     "salle": "GYMNASE DE LA TANNERIE",
      "tour": "2ème tour de COUPE"
     },
     {
      "code": "COFA018",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-13",
+     "heure": "11:00",
      "dom": "VCA DEP 1",
      "ext": "SMVB R2",
      "sd": null,
@@ -3673,8 +3673,8 @@
     },
     {
      "code": "COFA021",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2027-01-08",
+     "heure": "21:00",
      "dom": "ENOA DEP 1",
      "ext": "VBCM DEP",
      "sd": null,
@@ -4651,10 +4651,10 @@
      "heure": "19:30",
      "dom": "SCO R2",
      "ext": "SCO PNM",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU",
+     "sd": 1,
+     "se": 3,
+     "sets": "25:23, 20:25, 23:25, 20:25",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4683,8 +4683,8 @@
     },
     {
      "code": "COMA016",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-08",
+     "heure": "20:30",
      "dom": "ST BARTH DEP 2",
      "ext": "MURS ERIGNE DSM",
      "sd": null,
@@ -4695,14 +4695,14 @@
     },
     {
      "code": "COMA017",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-11",
+     "heure": "21:00",
      "dom": "SMVB DEP",
      "ext": "AC LONGUE R1",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "THOMAS DUPOUET",
+     "salle": "SALLE COUBERTIN",
      "tour": "2ème tour de COUPE"
     },
     {
