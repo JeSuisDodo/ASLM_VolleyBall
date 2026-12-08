@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T16:59:19+00:00",
+ "maj": "2026-12-08T16:43:01+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -3589,8 +3589,8 @@
     },
     {
      "code": "COFA014",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-08",
+     "heure": "20:30",
      "dom": "ASPTT DS",
      "ext": "SAUMUR DEP 1",
      "sd": null,
@@ -4296,10 +4296,10 @@
      "heure": "20:30",
      "dom": "ST BARTH 2",
      "ext": "VCA 3",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE",
+     "sd": 0,
+     "se": 3,
+     "sets": "18:25, 13:25, 20:25",
+     "salle": "",
      "tour": "1er tour de CHALLENGE"
     },
     {
@@ -4743,8 +4743,8 @@
     },
     {
      "code": "COM021",
-     "date": "2027-01-03",
-     "heure": "00000",
+     "date": "2026-12-08",
+     "heure": "20:30",
      "dom": "ASPTT DSM",
      "ext": "VCA DS",
      "sd": null,
@@ -4771,10 +4771,10 @@
      "heure": "20:30",
      "dom": "LE LION DSM",
      "ext": "ASLM 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DES TILLEULS",
+     "sd": 2,
+     "se": 3,
+     "sets": "25:19, 15:25, 18:25, 25:20, 9:15",
+     "salle": "",
      "tour": "1er tour de CHALLENGE"
     },
     {
