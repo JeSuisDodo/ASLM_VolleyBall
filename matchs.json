@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T16:43:01+00:00",
+ "maj": "2026-12-09T18:57:36+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -29,6 +29,16 @@
     },
     {
      "rang": 3,
+     "equipe": "ENOA 1",
+     "pts": 10,
+     "j": 5,
+     "g": 3,
+     "p": 2,
+     "sp": 12,
+     "sc": 7
+    },
+    {
+     "rang": 4,
      "equipe": "LE LION 1",
      "pts": 9,
      "j": 5,
@@ -36,16 +46,6 @@
      "p": 2,
      "sp": 9,
      "sc": 8
-    },
-    {
-     "rang": 4,
-     "equipe": "ENOA 1",
-     "pts": 7,
-     "j": 4,
-     "g": 2,
-     "p": 2,
-     "sp": 9,
-     "sc": 6
     },
     {
      "rang": 5,
@@ -61,11 +61,11 @@
      "rang": 6,
      "equipe": "USAC 1",
      "pts": 3,
-     "j": 5,
+     "j": 6,
      "g": 1,
-     "p": 4,
-     "sp": 6,
-     "sc": 14
+     "p": 5,
+     "sp": 7,
+     "sc": 17
     },
     {
      "rang": 7,
@@ -272,10 +272,10 @@
      "heure": "20:45",
      "dom": "USAC 1",
      "ext": "ENOA 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN LEHAY"
+     "sd": 1,
+     "se": 3,
+     "sets": "25:14, 13:25, 12:25, 12:25",
+     "salle": ""
     },
     {
      "code": "DSMA026",
@@ -2362,6 +2362,16 @@
     },
     {
      "rang": 4,
+     "equipe": "ST BARTH 1",
+     "pts": 9,
+     "j": 6,
+     "g": 3,
+     "p": 3,
+     "sp": 10,
+     "sc": 11
+    },
+    {
+     "rang": 5,
      "equipe": "DOUE 1",
      "pts": 7,
      "j": 5,
@@ -2371,7 +2381,7 @@
      "sc": 10
     },
     {
-     "rang": 5,
+     "rang": 6,
      "equipe": "STE GEMMES 1",
      "pts": 7,
      "j": 5,
@@ -2381,7 +2391,7 @@
      "sc": 10
     },
     {
-     "rang": 6,
+     "rang": 7,
      "equipe": "VCA 2",
      "pts": 6,
      "j": 5,
@@ -2389,16 +2399,6 @@
      "p": 3,
      "sp": 11,
      "sc": 13
-    },
-    {
-     "rang": 7,
-     "equipe": "ST BARTH 1",
-     "pts": 6,
-     "j": 5,
-     "g": 2,
-     "p": 3,
-     "sp": 7,
-     "sc": 11
     },
     {
      "rang": 8,
@@ -2424,11 +2424,11 @@
      "rang": 10,
      "equipe": "SCO 3",
      "pts": 1,
-     "j": 5,
+     "j": 6,
      "g": 0,
-     "p": 5,
+     "p": 6,
      "sp": 4,
-     "sc": 15
+     "sc": 18
     }
    ],
    "matchs": [
@@ -2746,10 +2746,10 @@
      "heure": "20:30",
      "dom": "SCO 3",
      "ext": "ST BARTH 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU"
+     "sd": 0,
+     "se": 3,
+     "sets": "18:25, 23:25, 16:25",
+     "salle": ""
     },
     {
      "code": "DS3A030",
@@ -3553,8 +3553,8 @@
     },
     {
      "code": "COFA011",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-15",
+     "heure": "19:00",
      "dom": "ST BARTH DEP 1",
      "ext": "SCO PNF",
      "sd": null,
@@ -3593,10 +3593,10 @@
      "heure": "20:30",
      "dom": "ASPTT DS",
      "ext": "SAUMUR DEP 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE MERMOZ",
+     "sd": 1,
+     "se": 3,
+     "sets": "25:19, 11:25, 12:25, 11:25",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -3649,8 +3649,8 @@
     },
     {
      "code": "COFA019",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2026-12-18",
+     "heure": "21:00",
      "dom": "VBCM R2",
      "ext": "AC LONGUE DEP 1",
      "sd": null,
@@ -4148,8 +4148,8 @@
     },
     {
      "code": "mixA018",
-     "date": "2027-02-05",
-     "heure": "20:00",
+     "date": "2027-02-02",
+     "heure": "20:30",
      "dom": "ASPTT 2",
      "ext": "VCA 1",
      "sd": null,
@@ -4172,8 +4172,8 @@
     },
     {
      "code": "mixA020",
-     "date": "2027-02-05",
-     "heure": "20:00",
+     "date": "2027-02-01",
+     "heure": "20:30",
      "dom": "ASLM 8",
      "ext": "DOUE 1",
      "sd": null,
@@ -4184,7 +4184,7 @@
     },
     {
      "code": "mixA021",
-     "date": "2027-02-05",
+     "date": "2027-01-04",
      "heure": "20:00",
      "dom": "MURS ERIGNE 2",
      "ext": "VCA 2",
@@ -4208,7 +4208,7 @@
     },
     {
      "code": "mixA023",
-     "date": "2027-02-05",
+     "date": "2027-01-05",
      "heure": "20:00",
      "dom": "ASPTT 3",
      "ext": "ASLM 6",
@@ -4244,8 +4244,8 @@
     },
     {
      "code": "mixA026",
-     "date": "2027-02-05",
-     "heure": "20:00",
+     "date": "2027-02-04",
+     "heure": "20:30",
      "dom": "LE LION 2",
      "ext": "SCO 6",
      "sd": null,
@@ -4687,10 +4687,10 @@
      "heure": "20:30",
      "dom": "ST BARTH DEP 2",
      "ext": "MURS ERIGNE DSM",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:18, 25:22, 25:23",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4747,10 +4747,10 @@
      "heure": "20:30",
      "dom": "ASPTT DSM",
      "ext": "VCA DS",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE MERMOZ",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:13, 25:8, 25:16",
+     "salle": "",
      "tour": "1er tour de CHALLENGE"
     },
     {
