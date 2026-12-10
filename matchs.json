@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T18:57:36+00:00",
+ "maj": "2026-12-10T20:53:33+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -3565,14 +3565,14 @@
     },
     {
      "code": "COFA012",
-     "date": "2027-01-03",
-     "heure": "20:00",
-     "dom": "ST BARTH DEP 2",
-     "ext": "AC LONGUE R1",
+     "date": "2026-12-11",
+     "heure": "21:00",
+     "dom": "AC LONGUE R1",
+     "ext": "ST BARTH DEP 2",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE",
+     "salle": "SALLE DE LA TÊTE NOIRE",
      "tour": "2ème tour de COUPE"
     },
     {
