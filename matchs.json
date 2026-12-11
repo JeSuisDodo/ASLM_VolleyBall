@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T20:53:33+00:00",
+ "maj": "2026-12-11T21:57:43+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -3569,10 +3569,10 @@
      "heure": "21:00",
      "dom": "AC LONGUE R1",
      "ext": "ST BARTH DEP 2",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA TÊTE NOIRE",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:12, 25:10, 25:6",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4699,10 +4699,10 @@
      "heure": "21:00",
      "dom": "SMVB DEP",
      "ext": "AC LONGUE R1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE COUBERTIN",
+     "sd": 3,
+     "se": 2,
+     "sets": "25:19, 18:25, 15:25, 25:18, 15:13",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4723,10 +4723,10 @@
      "heure": "20:30",
      "dom": "ASLM 2",
      "ext": "SCO DEP 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN LEHAY",
+     "sd": 3,
+     "se": 0,
+     "sets": "26:24, 25:16, 25:15",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
