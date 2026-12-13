@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T20:43:59+00:00",
+ "maj": "2026-12-13T19:56:01+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -3641,10 +3641,10 @@
      "heure": "11:00",
      "dom": "VCA DEP 1",
      "ext": "SMVB R2",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "FRANÇOIS CEVERT",
+     "sd": 0,
+     "se": 3,
+     "sets": "18:25, 19:25, 16:25",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
