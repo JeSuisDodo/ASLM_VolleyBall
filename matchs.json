@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T19:56:01+00:00",
+ "maj": "2026-12-14T22:38:07+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -2363,22 +2363,22 @@
     {
      "rang": 4,
      "equipe": "ST BARTH 1",
-     "pts": 9,
-     "j": 6,
+     "pts": 10,
+     "j": 7,
      "g": 3,
-     "p": 3,
-     "sp": 10,
-     "sc": 11
+     "p": 4,
+     "sp": 12,
+     "sc": 14
     },
     {
      "rang": 5,
      "equipe": "DOUE 1",
-     "pts": 7,
-     "j": 5,
-     "g": 3,
+     "pts": 9,
+     "j": 6,
+     "g": 4,
      "p": 2,
-     "sp": 9,
-     "sc": 10
+     "sp": 12,
+     "sc": 12
     },
     {
      "rang": 6,
@@ -2790,10 +2790,10 @@
      "heure": "20:30",
      "dom": "ST BARTH 1",
      "ext": "DOUE 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE"
+     "sd": 2,
+     "se": 3,
+     "sets": "25:18, 24:26, 17:25, 25:17, 12:15",
+     "salle": ""
     },
     {
      "code": "DS3A034",
@@ -3629,10 +3629,10 @@
      "heure": "21:00",
      "dom": "VCA DS",
      "ext": "VVB DEP",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "GYMNASE DE LA TANNERIE",
+     "sd": 2,
+     "se": 3,
+     "sets": "25:11, 17:25, 17:25, 25:18, 11:15",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -3661,14 +3661,14 @@
     },
     {
      "code": "COFA020",
-     "date": "2027-01-03",
-     "heure": "20:00",
+     "date": "2027-01-08",
+     "heure": "21:00",
      "dom": "ECVB DEP",
      "ext": "VCA DEP 2",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "DEMIANNAY",
+     "salle": "OMNISPORTS ST LEGER",
      "tour": "1er tour de CHALLENGE"
     },
     {
@@ -3680,7 +3680,7 @@
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "ESPACE LONGUENÉE",
+     "salle": "SALLE OMNISPORT SAINT LAMBERT",
      "tour": "1er tour de CHALLENGE"
     },
     {
