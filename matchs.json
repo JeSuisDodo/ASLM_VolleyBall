@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T22:38:07+00:00",
+ "maj": "2026-12-16T01:10:49+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -551,11 +551,11 @@
     {
      "rang": 1,
      "equipe": "ASCCHU 1",
-     "pts": 17,
-     "j": 6,
-     "g": 6,
+     "pts": 20,
+     "j": 7,
+     "g": 7,
      "p": 0,
-     "sp": 18,
+     "sp": 21,
      "sc": 4
     },
     {
@@ -570,36 +570,46 @@
     },
     {
      "rang": 3,
-     "equipe": "SCO 2",
-     "pts": 10,
-     "j": 5,
+     "equipe": "ASLM 4",
+     "pts": 11,
+     "j": 6,
      "g": 3,
-     "p": 2,
-     "sp": 12,
-     "sc": 7
+     "p": 3,
+     "sp": 13,
+     "sc": 11
     },
     {
      "rang": 4,
-     "equipe": "ASLM 4",
+     "equipe": "SCO 2",
      "pts": 10,
-     "j": 5,
+     "j": 6,
      "g": 3,
-     "p": 2,
-     "sp": 11,
-     "sc": 8
+     "p": 3,
+     "sp": 12,
+     "sc": 10
     },
     {
      "rang": 5,
-     "equipe": "ASPTT 3",
+     "equipe": "LONGUE 1",
      "pts": 7,
-     "j": 5,
-     "g": 2,
+     "j": 6,
+     "g": 3,
      "p": 3,
      "sp": 11,
-     "sc": 12
+     "sc": 13
     },
     {
      "rang": 6,
+     "equipe": "ASPTT 3",
+     "pts": 7,
+     "j": 6,
+     "g": 2,
+     "p": 4,
+     "sp": 11,
+     "sc": 15
+    },
+    {
+     "rang": 7,
      "equipe": "ASPTT 4",
      "pts": 6,
      "j": 5,
@@ -609,23 +619,13 @@
      "sc": 12
     },
     {
-     "rang": 7,
-     "equipe": "LONGUE 1",
-     "pts": 5,
-     "j": 5,
-     "g": 2,
-     "p": 3,
-     "sp": 8,
-     "sc": 11
-    },
-    {
      "rang": 8,
      "equipe": "SCO 1",
-     "pts": 2,
-     "j": 5,
-     "g": 1,
+     "pts": 5,
+     "j": 6,
+     "g": 2,
      "p": 4,
-     "sp": 4,
+     "sp": 7,
      "sc": 14
     },
     {
@@ -910,10 +910,10 @@
      "heure": "20:30",
      "dom": "SCO 2",
      "ext": "ASCCHU 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU"
+     "sd": 0,
+     "se": 3,
+     "sets": "20:25, 22:25, 22:25",
+     "salle": ""
     },
     {
      "code": "DS1A033",
@@ -921,10 +921,10 @@
      "heure": "20:30",
      "dom": "ASLM 4",
      "ext": "LONGUE 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN LEHAY"
+     "sd": 2,
+     "se": 3,
+     "sets": "24:26, 26:24, 25:23, 19:25, 14:16",
+     "salle": ""
     },
     {
      "code": "DS1A034",
@@ -932,10 +932,10 @@
      "heure": "20:30",
      "dom": "SCO 1",
      "ext": "ASPTT 3",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU"
+     "sd": 3,
+     "se": 0,
+     "sets": "25:18, 25:20, 25:17",
+     "salle": ""
     },
     {
      "code": "DS1A035",
@@ -1453,11 +1453,11 @@
      "rang": 2,
      "equipe": "ASLM 6",
      "pts": 14,
-     "j": 6,
+     "j": 7,
      "g": 5,
-     "p": 1,
-     "sp": 17,
-     "sc": 8
+     "p": 2,
+     "sp": 18,
+     "sc": 11
     },
     {
      "rang": 3,
@@ -1471,6 +1471,16 @@
     },
     {
      "rang": 4,
+     "equipe": "ASLM 3",
+     "pts": 11,
+     "j": 6,
+     "g": 4,
+     "p": 2,
+     "sp": 13,
+     "sc": 11
+    },
+    {
+     "rang": 5,
      "equipe": "ASPTT 5",
      "pts": 8,
      "j": 5,
@@ -1480,54 +1490,44 @@
      "sc": 10
     },
     {
-     "rang": 5,
-     "equipe": "ASLM 3",
-     "pts": 8,
-     "j": 5,
-     "g": 3,
-     "p": 2,
-     "sp": 10,
-     "sc": 10
-    },
-    {
      "rang": 6,
-     "equipe": "ASPTT 2",
-     "pts": 5,
-     "j": 5,
-     "g": 1,
+     "equipe": "SCO 6",
+     "pts": 6,
+     "j": 6,
+     "g": 2,
      "p": 4,
      "sp": 9,
-     "sc": 13
+     "sc": 14
     },
     {
      "rang": 7,
-     "equipe": "SCO 6",
-     "pts": 3,
-     "j": 5,
-     "g": 1,
+     "equipe": "ENOA 2",
+     "pts": 5,
+     "j": 6,
+     "g": 2,
      "p": 4,
-     "sp": 6,
-     "sc": 13
+     "sp": 9,
+     "sc": 15
     },
     {
      "rang": 8,
-     "equipe": "ASCCHU 2",
-     "pts": 3,
-     "j": 5,
+     "equipe": "ASPTT 2",
+     "pts": 5,
+     "j": 6,
      "g": 1,
-     "p": 4,
-     "sp": 5,
-     "sc": 13
+     "p": 5,
+     "sp": 10,
+     "sc": 16
     },
     {
      "rang": 9,
-     "equipe": "ENOA 2",
-     "pts": 2,
-     "j": 5,
+     "equipe": "ASCCHU 2",
+     "pts": 3,
+     "j": 6,
      "g": 1,
-     "p": 4,
+     "p": 5,
      "sp": 6,
-     "sc": 14
+     "sc": 16
     }
    ],
    "matchs": [
@@ -1812,10 +1812,10 @@
      "heure": "20:30",
      "dom": "ASPTT 2",
      "ext": "ENOA 2",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE MERMOZ"
+     "sd": 1,
+     "se": 3,
+     "sets": "25:27, 25:23, 17:25, 15:25",
+     "salle": ""
     },
     {
      "code": "DS2A034",
@@ -1823,10 +1823,10 @@
      "heure": "20:45",
      "dom": "ASCCHU 2",
      "ext": "ASLM 3",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN MONNET"
+     "sd": 1,
+     "se": 3,
+     "sets": "25:23, 20:25, 22:25, 19:25",
+     "salle": ""
     },
     {
      "code": "DS2A035",
@@ -1834,10 +1834,10 @@
      "heure": "20:30",
      "dom": "ASLM 6",
      "ext": "SCO 6",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN LEHAY"
+     "sd": 1,
+     "se": 3,
+     "sets": "25:22, 16:25, 22:25, 18:25",
+     "salle": ""
     },
     {
      "code": "DS2A037",
@@ -3557,10 +3557,10 @@
      "heure": "19:00",
      "dom": "ST BARTH DEP 1",
      "ext": "SCO PNF",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE LA GEMMETRIE",
+     "sd": 1,
+     "se": 3,
+     "sets": "22:25, 27:25, 18:25, 16:25",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4803,14 +4803,14 @@
     },
     {
      "code": "COM026",
-     "date": "2027-01-03",
-     "heure": "15:00",
-     "dom": "ASLM 10",
-     "ext": "ECVB DEP",
+     "date": "2026-12-18",
+     "heure": "21:00",
+     "dom": "ECVB DEP",
+     "ext": "ASLM 10",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "SALLE JEAN LEHAY",
+     "salle": "SALLE DE ST LEGER SOUS CHOLET",
      "tour": "1er tour de CHALLENGE"
     },
     {
