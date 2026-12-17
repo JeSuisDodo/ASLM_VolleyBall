@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T15:58:26+00:00",
+ "maj": "2026-12-17T11:40:46+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -20,11 +20,11 @@
     {
      "rang": 2,
      "equipe": "ASLM 1",
-     "pts": 11,
-     "j": 5,
-     "g": 4,
+     "pts": 14,
+     "j": 6,
+     "g": 5,
      "p": 1,
-     "sp": 12,
+     "sp": 15,
      "sc": 6
     },
     {
@@ -71,11 +71,11 @@
      "rang": 7,
      "equipe": "MURS ERIGNE 1",
      "pts": 1,
-     "j": 5,
+     "j": 6,
      "g": 0,
-     "p": 5,
+     "p": 6,
      "sp": 4,
-     "sc": 15
+     "sc": 18
     }
    ],
    "matchs": [
@@ -305,10 +305,10 @@
      "heure": "20:30",
      "dom": "MURS ERIGNE 1",
      "ext": "ASLM 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DES GRANDS MOULINS"
+     "sd": 0,
+     "se": 3,
+     "sets": "23:25, 18:25, 20:25",
+     "salle": ""
     },
     {
      "code": "DSMR030",
@@ -561,11 +561,11 @@
     {
      "rang": 2,
      "equipe": "BAUGE 1",
-     "pts": 13,
-     "j": 6,
-     "g": 5,
+     "pts": 16,
+     "j": 7,
+     "g": 6,
      "p": 1,
-     "sp": 16,
+     "sp": 19,
      "sc": 9
     },
     {
@@ -612,11 +612,11 @@
      "rang": 7,
      "equipe": "ASPTT 4",
      "pts": 6,
-     "j": 5,
+     "j": 6,
      "g": 2,
-     "p": 3,
+     "p": 4,
      "sp": 9,
-     "sc": 12
+     "sc": 15
     },
     {
      "rang": 8,
@@ -943,10 +943,10 @@
      "heure": "20:30",
      "dom": "BAUGE 1",
      "ext": "ASPTT 4",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "GYMNASE DES MAUCARDIERES VIEIL"
+     "sd": 3,
+     "se": 0,
+     "sets": "25:14, 25:16, 25:19",
+     "salle": ""
     },
     {
      "code": "DS1A037",
@@ -2731,7 +2731,7 @@
     },
     {
      "code": "DS3A028",
-     "date": "2026-12-02",
+     "date": "2027-01-06",
      "heure": "20:30",
      "dom": "DOUE 1",
      "ext": "STE GEMMES 1",
@@ -2797,8 +2797,8 @@
     },
     {
      "code": "DS3A034",
-     "date": "2026-12-14",
-     "heure": "20:35",
+     "date": "2026-12-17",
+     "heure": "20:30",
      "dom": "STE GEMMES 1",
      "ext": "BAUGE 2",
      "sd": null,
@@ -2808,7 +2808,7 @@
     },
     {
      "code": "DS3A035",
-     "date": "2026-12-15",
+     "date": "2027-01-05",
      "heure": "20:45",
      "dom": "ASLM 5",
      "ext": "SCO 4",
