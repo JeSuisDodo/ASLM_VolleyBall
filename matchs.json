@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T11:18:18+00:00",
+ "maj": "2026-12-19T10:46:05+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -30,12 +30,12 @@
     {
      "rang": 3,
      "equipe": "ENOA 1",
-     "pts": 10,
-     "j": 5,
-     "g": 3,
+     "pts": 13,
+     "j": 6,
+     "g": 4,
      "p": 2,
-     "sp": 12,
-     "sc": 7
+     "sp": 15,
+     "sc": 8
     },
     {
      "rang": 4,
@@ -51,11 +51,11 @@
      "rang": 5,
      "equipe": "ASPTT 1",
      "pts": 5,
-     "j": 5,
+     "j": 6,
      "g": 2,
-     "p": 3,
-     "sp": 7,
-     "sc": 12
+     "p": 4,
+     "sp": 8,
+     "sc": 15
     },
     {
      "rang": 6,
@@ -283,10 +283,10 @@
      "heure": "20:30",
      "dom": "ENOA 1",
      "ext": "ASPTT 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE ST LAMBERT LA POTHERI"
+     "sd": 3,
+     "se": 1,
+     "sets": "21:25, 25:17, 25:14, 25:15",
+     "salle": ""
     },
     {
      "code": "DSMA027",
@@ -3653,10 +3653,10 @@
      "heure": "21:00",
      "dom": "VBCM R2",
      "ext": "AC LONGUE DEP 1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DU SPORTING BEAUPREAU",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:17, 25:12, 25:13",
+     "salle": "",
      "tour": "1er tour de CHALLENGE"
     },
     {
@@ -4807,10 +4807,10 @@
      "heure": "21:00",
      "dom": "ECVB DEP",
      "ext": "ASLM 10",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE DE ST LEGER SOUS CHOLET",
+     "sd": 3,
+     "se": 0,
+     "sets": "25:21, 25:12, 25:20",
+     "salle": "",
      "tour": "1er tour de CHALLENGE"
     },
     {
