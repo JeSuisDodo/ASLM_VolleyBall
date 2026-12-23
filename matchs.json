@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T12:41:26+00:00",
+ "maj": "2026-12-23T12:18:42+00:00",
  "saison": "2026/2027",
  "poules": [
   {
@@ -3617,10 +3617,10 @@
      "heure": "21:15",
      "dom": "ASLM DS",
      "ext": "SCO R1",
-     "sd": null,
-     "se": null,
-     "sets": "",
-     "salle": "SALLE JEAN LEHAY",
+     "sd": 0,
+     "se": 3,
+     "sets": "11:25, 13:25, 12:25",
+     "salle": "",
      "tour": "2ème tour de COUPE"
     },
     {
@@ -4256,14 +4256,14 @@
     },
     {
      "code": "mixA027",
-     "date": "2027-02-05",
-     "heure": "20:00",
-     "dom": "SCO 4",
-     "ext": "BAUGE 1",
+     "date": "2027-01-06",
+     "heure": "20:30",
+     "dom": "BAUGE 1",
+     "ext": "SCO 4",
      "sd": null,
      "se": null,
      "sets": "",
-     "salle": "SALLE JEAN ROUSSEAU",
+     "salle": "COMPLEXE SPORTIF DE CHATEAUCOI",
      "tour": "1er tour de CHALLENGE"
     },
     {
